@@ -1,45 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DomainHub</title>
+<title>DomainHub — Premium Domains</title>
+
 <script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+.glow {
+  background: radial-gradient(circle at center, rgba(255,255,255,0.1), transparent);
+}
+</style>
 </head>
 
 <body class="bg-black text-white">
 
-<section class="text-center py-24 bg-gradient-to-b from-black to-gray-900">
-<h1 class="text-5xl font-bold mb-4">Buy & Sell Premium Domains</h1>
-<p class="mb-6 text-gray-400">Flip high-value domains faster than ever.</p>
+<!-- HERO -->
+<section class="text-center py-28 px-6 glow">
+<h1 class="text-5xl md:text-6xl font-bold mb-6">
+Buy & Sell <span class="text-gray-300">Premium Domains</span>
+</h1>
 
-<button class="border px-6 py-3 mr-3 hover:bg-white hover:text-black">Browse</button>
-<button class="border px-6 py-3 hover:bg-white hover:text-black">List Domain</button>
-</section>
+<p class="text-lg opacity-70 max-w-xl mx-auto mb-8">
+The fastest way to discover, buy, and flip high-value domains globally.
+</p>
 
-<section class="py-20 text-center">
-<h2 class="text-3xl mb-10">Trusted Platform</h2>
-<div class="grid md:grid-cols-3 gap-6 px-6">
-<div class="bg-gray-900 p-6">50K+ Domains Sold</div>
-<div class="bg-gray-900 p-6">120+ Countries</div>
-<div class="bg-gray-900 p-6">4.8★ Rating</div>
+<div>
+<button onclick="cta()" class="bg-white text-black px-6 py-3 mr-3 rounded">
+Browse Domains
+</button>
+
+<button onclick="cta()" class="border px-6 py-3 rounded hover:bg-white hover:text-black">
+List Your Domain
+</button>
+</div>
+
+<!-- HERO IMAGE -->
+<div class="mt-12 flex justify-center">
+  <img 
+    src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200"
+    class="rounded-xl shadow-2xl max-w-4xl w-full"
+    alt="Domain dashboard"
+    loading="lazy">
 </div>
 </section>
 
+<!-- TRUST STATS -->
 <section class="py-20 text-center">
-<h2 class="text-3xl mb-10">Features</h2>
-<div class="grid md:grid-cols-3 gap-6 px-6">
-<div class="bg-gray-900 p-6">AI Valuation</div>
-<div class="bg-gray-900 p-6">Secure Escrow</div>
-<div class="bg-gray-900 p-6">Instant Listings</div>
+<h2 class="text-3xl mb-10">Trusted Worldwide</h2>
+
+<div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+<div class="bg-gray-900 p-6 rounded-xl">
+<h3 class="text-3xl font-bold">50K+</h3>
+<p class="opacity-70">Domains Sold</p>
+</div>
+
+<div class="bg-gray-900 p-6 rounded-xl">
+<h3 class="text-3xl font-bold">120+</h3>
+<p class="opacity-70">Countries</p>
+</div>
+
+<div class="bg-gray-900 p-6 rounded-xl">
+<h3 class="text-3xl font-bold">4.8★</h3>
+<p class="opacity-70">User Rating</p>
+</div>
 </div>
 </section>
 
+<!-- FEATURES -->
+<section class="py-20 px-6 text-center">
+<h2 class="text-3xl mb-10">Everything You Need</h2>
+
+<div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+<div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+  <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=800"
+       class="rounded mb-4"
+       alt="Analytics"
+       loading="lazy">
+  <h3 class="text-xl mb-2">AI Valuation</h3>
+  <p class="opacity-70">Instantly estimate domain value using AI.</p>
+</div>
+
+<div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+  <img src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?q=80&w=800"
+       class="rounded mb-4"
+       alt="Secure payment"
+       loading="lazy">
+  <h3 class="text-xl mb-2">Secure Transactions</h3>
+  <p class="opacity-70">Built-in escrow ensures safe deals.</p>
+</div>
+
+<div class="bg-gray-900 p-6 rounded-xl hover:scale-105 transition">
+  <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800"
+       class="rounded mb-4"
+       alt="Marketplace"
+       loading="lazy">
+  <h3 class="text-xl mb-2">Global Marketplace</h3>
+  <p class="opacity-70">Access buyers and sellers worldwide.</p>
+</div>
+
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="py-20 text-center bg-gray-900">
+<h2 class="text-3xl mb-10">How It Works</h2>
+
+<div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+<div>
+<h3 class="text-xl mb-2">1. List Domain</h3>
+<p class="opacity-70">Add your domain in seconds</p>
+</div>
+
+<div>
+<h3 class="text-xl mb-2">2. Get Offers</h3>
+<p class="opacity-70">Receive bids from buyers</p>
+</div>
+
+<div>
+<h3 class="text-xl mb-2">3. Close Deal</h3>
+<p class="opacity-70">Securely complete the sale</p>
+</div>
+
+</div>
+</section>
+
+<!-- URGENCY -->
 <section class="text-center py-20">
-<h2 class="text-3xl mb-4">Limited Offer</h2>
-<p class="mb-6 text-gray-400">0% commission for 30 days</p>
-<button class="border px-6 py-3 hover:bg-white hover:text-black">Start Free</button>
+<h2 class="text-3xl mb-4">Launch Offer</h2>
+<p class="opacity-70 mb-6">0% commission for your first 30 days</p>
+
+<button onclick="cta()" class="bg-white text-black px-6 py-3 rounded">
+Start Selling Free
+</button>
 </section>
+
+<!-- FINAL CTA -->
+<section class="text-center py-20 bg-gray-900">
+<h2 class="text-3xl mb-4">Ready to Flip Domains?</h2>
+<p class="opacity-70 mb-6">Join thousands of domain investors today</p>
+
+<button onclick="cta()" class="bg-white text-black px-6 py-3 rounded">
+Get Started
+</button>
+</section>
+
+<script>
+function cta(){
+alert("Welcome to DomainHub 🚀")
+}
+</script>
 
 </body>
 </html>
